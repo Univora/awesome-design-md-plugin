@@ -1,0 +1,37 @@
+{
+  "name": "awesome-design-md-skill",
+  "version": "0.1.0",
+  "description": "Claude Code plugin wrapping VoltAgent/awesome-design-md",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests scripts",
+    "format": "prettier --write \"**/*.{ts,md,json,yml}\"",
+    "sync": "tsx scripts/sync-upstream.ts",
+    "build:catalog": "tsx scripts/build-catalog.ts",
+    "verify:attribution": "tsx scripts/verify-attribution.ts",
+    "verify:upstream-fresh": "tsx scripts/verify-upstream-fresh.ts",
+    "verify:bundle-size": "tsx scripts/verify-bundle-size.ts"
+  },
+  "dependencies": {
+    "colord": "^2.9.3",
+    "gray-matter": "^4.0.3",
+    "proper-lockfile": "^4.1.2",
+    "yaml": "^2.5.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.3.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^1.6.0"
+  }
+}

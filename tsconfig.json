@@ -13,5 +13,6 @@
     "rootDir": ".",
     "lib": ["ES2022"]
   },
-  "include": ["src/**/*", "scripts/**/*", "tests/**/*"]
+  "include": ["src/**/*", "scripts/**/*", "tests/**/*"],
+  "exclude": ["node_modules", "dist", "sources/upstream/awesome-design-md"]
 }

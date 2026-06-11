@@ -1,0 +1,6 @@
+node_modules/
+dist/
+sources/upstream/
+pnpm-lock.yaml
+coverage/
+*.min.js

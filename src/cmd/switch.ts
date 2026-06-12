@@ -24,7 +24,9 @@ function notFound(slug: string): Error & { code: 'DESIGN_NOT_FOUND' } {
   return e;
 }
 
-export async function runSwitch(opts: SwitchOptions): Promise<{ from: DesignSlug; to: DesignMeta }> {
+export async function runSwitch(
+  opts: SwitchOptions,
+): Promise<{ from: DesignSlug; to: DesignMeta }> {
   const stdout = outFn(opts.stdout ?? ((s) => process.stdout.write(s)));
 
   const catalog = loadCatalog(join(opts.sourcesDir, 'catalog.json'));
@@ -34,17 +36,20 @@ export async function runSwitch(opts: SwitchOptions): Promise<{ from: DesignSlug
   }
 
   const state = readProject(opts.projectRoot);
-  const currentSlugs = state.installedDesigns.map((d) => d.slug);
-  const from = currentSlugs[0];
-  if (!from) {
+  const current = state.installedDesigns[0];
+  if (!current) {
     const e = new Error('No design is currently installed; use the add command first.') as Error & {
       code: 'DESIGN_NOT_FOUND';
     };
     e.code = 'DESIGN_NOT_FOUND';
     throw e;
   }
+  const from = current.slug;
 
-  if (from === target.slug) {
+  // No-op only when the *installed bytes* already match the upstream
+  // sha256 for this slug. A sha256 mismatch (e.g. after `update`) means
+  // the local DESIGN.md is stale and we should refresh.
+  if (from === target.slug && current.sourceSha256 === target.sha256) {
     stdout(`Already using ${from}. No changes.`);
     return { from, to: target };
   }
@@ -55,7 +60,6 @@ export async function runSwitch(opts: SwitchOptions): Promise<{ from: DesignSlug
   uninstall(opts.projectRoot, from);
   install(opts.projectRoot, target, opts.sourcesDir, { force: true });
 
-  const updated = state.installedDesigns.length;
-  stdout(`Switched from ${from} -> ${target.slug}. ${updated} design(s) updated.`);
+  stdout(`Switched from ${from} -> ${target.slug}.`);
   return { from, to: target };
 }

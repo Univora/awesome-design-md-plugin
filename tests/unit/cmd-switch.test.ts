@@ -96,4 +96,51 @@ describe('runSwitch', () => {
     }
     expect(threw).toBe(true);
   });
+
+  it('is a no-op when the installed sha256 already matches the catalog sha256', async () => {
+    const sourcesDir = freshDir('sw-src-');
+    const projectRoot = freshDir('sw-');
+    const alpha = makeSource(sourcesDir, 'alpha', '# Alpha\n');
+    writeCatalog(sourcesDir, [alpha]);
+    install(projectRoot, alpha, sourcesDir);
+
+    const stdout: string[] = [];
+    const result = await runSwitch({
+      projectRoot,
+      sourcesDir,
+      slug: 'alpha',
+      stdout: (s) => stdout.push(s),
+    });
+
+    expect(result.from).toBe('alpha');
+    expect(result.to.slug).toBe('alpha');
+    expect(stdout.join('')).toContain('Already using alpha');
+    expect(existsSync(join(projectRoot, 'design-md', 'alpha', 'DESIGN.md'))).toBe(true);
+  });
+
+  it('re-installs when the installed sha256 is stale relative to the catalog', async () => {
+    const sourcesDir = freshDir('sw-src-');
+    const projectRoot = freshDir('sw-');
+    const alpha = makeSource(sourcesDir, 'alpha', '# Alpha v1\n');
+    writeCatalog(sourcesDir, [alpha]);
+    install(projectRoot, alpha, sourcesDir);
+
+    const updated = makeSource(sourcesDir, 'alpha', '# Alpha v2\n');
+    writeCatalog(sourcesDir, [updated]);
+
+    const stdout: string[] = [];
+    const result = await runSwitch({
+      projectRoot,
+      sourcesDir,
+      slug: 'alpha',
+      stdout: (s) => stdout.push(s),
+    });
+
+    expect(result.from).toBe('alpha');
+    expect(result.to.sha256).toBe(updated.sha256);
+    expect(stdout.join('')).toContain('Switched from alpha -> alpha');
+    expect(readFileSync(join(projectRoot, 'design-md', 'alpha', 'DESIGN.md'), 'utf8')).toBe(
+      '# Alpha v2\n',
+    );
+  });
 });

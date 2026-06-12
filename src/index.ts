@@ -12,11 +12,11 @@ export * from './lib/file-manager.js';
 export * from './lib/state-store.js';
 export * from './lib/template.js';
 export * from './lib/derive.js';
-export * from './lib/frontmatter.js';
+export { parseFrontmatter as parseFrontmatterRaw } from './lib/frontmatter.js';
 export * from './lib/schema.js';
 export * from './lib/attribution.js';
 export * from './lib/upstream-adapter.js';
-export * from './lib/types.js';
+export { DesignMeta, DesignSlug, ProjectState, UserPreferences, ErrorCode } from './lib/types.js';
 
 export { runList } from './cmd/list.js';
 export { runInfo } from './cmd/info.js';

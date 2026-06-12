@@ -1,0 +1,23 @@
+name: weekly-sync
+on: { schedule: [{ cron: '0 6 * * 1' }], workflow_dispatch: {} }
+permissions: { contents: write, pull-requests: write }
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with: { version: 9 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      - name: Run sync
+        run: |
+          REPORT=$(pnpm sync 2>&1) || echo "::warning::sync exited non-zero"
+          echo "$REPORT" >> "$GITHUB_STEP_SUMMARY"
+      - uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: 'chore(sync): upstream update'
+          title: 'chore(sync): upstream update'
+          body: 'Automated weekly sync. See step summary for details.'
+          branch: chore/weekly-sync

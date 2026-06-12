@@ -1,5 +1,8 @@
 import { describe, it, expect } from 'vitest';
-import { checkBundleSizeDelta } from '../../scripts/verify-bundle-size.js';
+import { mkdtempSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { checkBundleSizeDelta, countFilesUnder } from '../../scripts/verify-bundle-size.js';
 
 describe('checkBundleSizeDelta', () => {
   it('passes when sources/ growth is under the 20% threshold', () => {
@@ -36,5 +39,20 @@ describe('checkBundleSizeDelta', () => {
     expect(yes.ok).toBe(true);
     const no = checkBundleSizeDelta({ previousFiles: 10, currentFiles: 13 });
     expect(no.ok).toBe(false);
+  });
+});
+
+describe('countFilesUnder', () => {
+  it('excludes per-slug NOTICE files from the count', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'vbs-test-'));
+    try {
+      mkdirSync(join(dir, 'alpha'));
+      writeFileSync(join(dir, 'alpha', 'DESIGN.md'), 'x');
+      writeFileSync(join(dir, 'alpha', 'NOTICE'), 'x');
+      writeFileSync(join(dir, 'NOTICE'), 'x');
+      expect(countFilesUnder(dir)).toBe(1);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 });

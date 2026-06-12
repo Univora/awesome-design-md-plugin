@@ -38,7 +38,7 @@ export function checkBundleSizeDelta(input: BundleSizeInput): BundleSizeResult {
   };
 }
 
-function countFilesUnder(dir: string): number {
+export function countFilesUnder(dir: string): number {
   let n = 0;
   function walk(d: string): void {
     let entries: string[];
@@ -51,7 +51,7 @@ function countFilesUnder(dir: string): number {
       const p = join(d, e);
       const s = statSync(p);
       if (s.isDirectory()) walk(p);
-      else n++;
+      else if (e !== 'NOTICE') n++;
     }
   }
   walk(dir);
@@ -63,7 +63,10 @@ function previousFileCount(sourcesDir: string): number {
     const out = execSync(`git ls-tree -r --name-only HEAD~1 ${sourcesDir}`, {
       encoding: 'utf8',
     });
-    return out.split('\n').filter((l) => l.length > 0).length;
+    return out
+      .split('\n')
+      .filter((l) => l.length > 0)
+      .filter((l) => !l.endsWith('/NOTICE') && l !== 'NOTICE').length;
   } catch {
     return 0;
   }

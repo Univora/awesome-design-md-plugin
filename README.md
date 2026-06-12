@@ -7,16 +7,42 @@
 
 ## Quickstart
 
-(Full quickstart lands in Task 6.4 — for now this is a placeholder.)
+From your project root, ask the agent:
 
-```bash
-# Inside your project root
-/design-md            # get a recommendation
-/design-md:apply      # apply the chosen design
+```text
+/design-md
 ```
 
-See `docs/USAGE.md` for the full guide (EN) or `docs/USAGE.zh-CN.md` (简体中文).
+The plugin detects what kind of project you're in, recommends up to 4 designs,
+and — once you confirm the top pick — copies its `DESIGN.md`, `tokens.css`,
+and `preview.html` into `design-md/<slug>/`. Open
+`design-md/<slug>/preview.html` to see the design rendered with sample
+content.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `/design-md` | Detect, recommend, install the top pick. |
+| `/design-md:list` | List every bundled design. |
+| `/design-md:info <slug>` | Show one design's frontmatter + tokens. |
+| `/design-md:switch <slug>` | Replace the installed design. |
+| `/design-md:remove <slug>` | Uninstall the current design. |
+| `/design-md:update` | Pull the latest snapshot from upstream. |
+
+## Docs
+
+- [docs/USAGE.md](docs/USAGE.md) — full usage guide (English)
+- [docs/USAGE.zh-CN.md](docs/USAGE.zh-CN.md) — full usage guide (简体中文)
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — 5-layer architecture, data flow, MIT compliance
+
+## Attribution
+
+The plugin is a thin redistribution layer over
+[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md).
+Every bundled design has a per-directory `NOTICE`; the repo root `NOTICE`
+links the upstream `LICENSE`. No design content is modified.
 
 ## License
 
-MIT — see `LICENSE` and `NOTICE`.
+MIT — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).

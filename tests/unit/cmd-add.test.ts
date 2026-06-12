@@ -2,6 +2,7 @@ import { describe, it, expect, afterEach, vi } from 'vitest';
 import { mkdtempSync, writeFileSync, mkdirSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 import { runAdd } from '../../src/cmd/add.js';
 import { readProject } from '../../src/lib/state-store.js';
 import type { DesignMeta, DesignSlug } from '../../src/lib/types.js';
@@ -23,6 +24,7 @@ function makeSource(sourcesDir: string, slug: string, body: string): DesignMeta 
   mkdirSync(designDir, { recursive: true });
   const designPath = join(designDir, 'DESIGN.md');
   writeFileSync(designPath, body);
+  const sha256 = createHash('sha256').update(readFileSync(designPath)).digest('hex');
   return {
     slug: slug as DesignSlug,
     name: `Design ${slug}`,
@@ -30,7 +32,7 @@ function makeSource(sourcesDir: string, slug: string, body: string): DesignMeta 
     category: 'productivity',
     tags: ['dark', 'versatile'],
     sourcePath: designPath,
-    sha256: 'a'.repeat(64),
+    sha256,
   };
 }
 

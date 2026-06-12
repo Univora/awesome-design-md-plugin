@@ -1,39 +1,32 @@
-import { execSync } from 'node:child_process';
-import { mkdirSync, writeFileSync, rmSync, existsSync } from 'node:fs';
+import { sync } from '../src/lib/sync-engine.js';
+import { buildCatalog, writeCatalog } from '../src/lib/catalog.js';
+import { ensureNotice } from '../src/lib/attribution.js';
 import { join } from 'node:path';
 
-const REPO = 'VoltAgent/awesome-design-md';
-const REF = 'main';
-const ROOT = 'sources/upstream/awesome-design-md';
-const TMP = `${ROOT}.tmp`;
+const sourcesDir = join(process.cwd(), 'sources/upstream/awesome-design-md');
 
-function sh(cmd: string): string {
-  return execSync(cmd, { encoding: 'utf8' }).trim();
+const report = await sync({
+  sourcesDir,
+  offline: !process.env.GITHUB_TOKEN && process.env.SYNC_OFFLINE !== '0',
+});
+
+ensureNotice(sourcesDir);
+const meta = buildCatalog(sourcesDir);
+writeCatalog(meta, join(sourcesDir, 'catalog.json'));
+
+const summary = {
+  status: report.status,
+  added: report.added.length,
+  updated: report.updated.length,
+  removed: report.removed.length,
+  errors: report.errors.length,
+};
+console.log(JSON.stringify(summary, null, 2));
+if (report.errors.length > 0) {
+  for (const e of report.errors) console.error(`  - ${e.slug ?? '(catalog)'}: ${e.message}`);
 }
 
-if (existsSync(TMP)) rmSync(TMP, { recursive: true, force: true });
-mkdirSync(TMP, { recursive: true });
-
-sh(`git clone --depth 1 --filter=blob:none --sparse https://github.com/${REPO}.git ${TMP}`);
-sh(`git -C ${TMP} sparse-checkout set design-md`);
-
-const srcTree = sh(`git -C ${TMP} ls-tree -r HEAD --name-only`)
-  .split('\n')
-  .filter(p => p.startsWith('design-md/'));
-
-const targetRoot = join(process.cwd(), ROOT);
-if (existsSync(targetRoot)) rmSync(targetRoot, { recursive: true, force: true });
-mkdirSync(targetRoot, { recursive: true });
-
-for (const rel of srcTree) {
-  const target = join(targetRoot, rel.replace(/^design-md\//, ''));
-  mkdirSync(join(target, '..'), { recursive: true });
-  const content = sh(`git -C ${TMP} show HEAD:${rel}`);
-  writeFileSync(target, content);
+if (report.status === 'error') process.exit(1);
+if (report.status === 'partial' && report.errors.length > 0 && report.added.length === 0 && report.updated.length === 0) {
+  process.exit(2);
 }
-
-const sha = sh(`git -C ${TMP} rev-parse HEAD`);
-writeFileSync(join(targetRoot, 'UPSTREAM_SHA'), sha + '\n');
-
-rmSync(TMP, { recursive: true, force: true });
-console.log(`Synced ${srcTree.length} files from ${REPO}@${sha.slice(0, 7)}`);

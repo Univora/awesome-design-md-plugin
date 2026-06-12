@@ -6,7 +6,7 @@ import type { DesignMeta, DesignSlug } from './types.js';
 
 type MetaOverlay = Record<string, { category: string; tags: string[] }>;
 
-function loadMetaOverlay(sourcesDir: string): MetaOverlay {
+export function loadMetaOverlay(sourcesDir: string): MetaOverlay {
   const metaPath = join(sourcesDir, '_meta.json');
   if (!existsSync(metaPath)) return {};
   try {

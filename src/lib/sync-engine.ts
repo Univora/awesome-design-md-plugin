@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { createUpstreamAdapter } from './upstream-adapter.js';
+import { ensureNotice } from './attribution.js';
 import type { DesignMeta, DesignSlug } from './types.js';
 
 export type SyncStatus = 'ok' | 'offline' | 'partial' | 'error';
@@ -147,7 +148,6 @@ export async function sync(opts: SyncOptions): Promise<SyncReport> {
       const designDir = join(sourcesDir, slug);
       if (!existsSync(designDir)) mkdirSync(designDir, { recursive: true });
       writeFileSync(join(designDir, 'DESIGN.md'), body);
-      writeNotice(sourcesDir, slug);
       const designPath = join(designDir, 'DESIGN.md');
       fetched.push({
         slug: slug as DesignSlug,
@@ -184,6 +184,7 @@ export async function sync(opts: SyncOptions): Promise<SyncReport> {
     writeFileSync(join(sourcesDir, 'catalog.json'), catalogJson);
     const upstreamSha = adapter.gitBlobSha1(catalogJson);
     writeFileSync(join(sourcesDir, 'UPSTREAM_SHA'), upstreamSha + '\n');
+    ensureNotice(sourcesDir);
   }
 
   return report;

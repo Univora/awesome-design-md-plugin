@@ -64,10 +64,6 @@ export function parseFrontmatter(raw: string): { meta: Record<string, unknown>; 
       meta[key] = valueLines.join('\n').trim();
       continue;
     }
-    if (tail === '|' || tail === '>') {
-      i++;
-      continue;
-    }
     // Quoted scalar.
     const quote = tail[0];
     if (quote === '"' || quote === "'") {

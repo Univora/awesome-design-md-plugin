@@ -23,7 +23,8 @@ function loadMetaOverlay(sourcesDir: string): MetaOverlay {
       };
     }
     return out;
-  } catch {
+  } catch (err) {
+    console.warn(`[catalog] failed to parse ${metaPath}; falling back to empty overlay:`, err);
     return {};
   }
 }
@@ -70,5 +71,14 @@ export function writeCatalog(meta: DesignMeta[], snapshotPath: string): void {
 
 export function loadCatalog(snapshotPath: string): DesignMeta[] {
   if (!existsSync(snapshotPath)) return [];
-  return JSON.parse(readFileSync(snapshotPath, 'utf8')) as DesignMeta[];
+  try {
+    return JSON.parse(readFileSync(snapshotPath, 'utf8')) as DesignMeta[];
+  } catch (err) {
+    const e = new Error(
+      `Failed to parse catalog snapshot at ${snapshotPath}: ${(err as Error).message}`,
+    ) as Error & { code: 'STATE_CORRUPT'; cause: unknown };
+    e.code = 'STATE_CORRUPT';
+    e.cause = err;
+    throw e;
+  }
 }

@@ -1,8 +1,10 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, afterEach } from 'vitest';
 import { buildCatalog, writeCatalog, loadCatalog } from '../../src/lib/catalog.js';
-import { mkdtempSync, writeFileSync, mkdirSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+
+const tempDirs: string[] = [];
 
 function makeDesign(dir: string, slug: string, name: string) {
   const sub = join(dir, slug);
@@ -21,6 +23,19 @@ description: ${name} inspired design
 function writeMeta(dir: string, meta: Record<string, { category: string; tags: string[] }>) {
   writeFileSync(join(dir, '_meta.json'), JSON.stringify(meta));
 }
+
+function freshDir(prefix: string): string {
+  const d = mkdtempSync(join(tmpdir(), prefix));
+  tempDirs.push(d);
+  return d;
+}
+
+afterEach(() => {
+  while (tempDirs.length > 0) {
+    const d = tempDirs.pop();
+    if (d) rmSync(d, { recursive: true, force: true });
+  }
+});
 
 describe('catalog', () => {
   it('walks sources, joins _meta.json, and returns sorted DesignMeta[]', () => {
@@ -95,5 +110,18 @@ describe('catalog', () => {
     const only = cat[0]!;
     expect(only.category).toBe('other');
     expect(only.tags).toEqual([]);
+  });
+
+  it('loadCatalog throws a STATE_CORRUPT error when snapshot JSON is invalid', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'cat-'));
+    const snap = join(dir, 'catalog.json');
+    writeFileSync(snap, '{not valid json');
+    try {
+      loadCatalog(snap);
+      throw new Error('expected loadCatalog to throw');
+    } catch (err) {
+      const e = err as Error & { code?: string };
+      expect(e.code).toBe('STATE_CORRUPT');
+    }
   });
 });

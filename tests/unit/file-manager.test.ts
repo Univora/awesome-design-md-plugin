@@ -136,18 +136,18 @@ describe('file-manager', () => {
     // State still has the v1 sha; local file is v1.
     const stateAfterFirstFail = readProject(root);
     expect(stateAfterFirstFail.installedDesigns[0]!.sourceSha256).toBe(meta.sha256);
-    expect(
-      readFileSync(join(root, 'design-md', 'alpha', 'DESIGN.md'), 'utf8'),
-    ).toBe('# Alpha v1\n');
+    expect(readFileSync(join(root, 'design-md', 'alpha', 'DESIGN.md'), 'utf8')).toBe(
+      '# Alpha v1\n',
+    );
 
     // With force, install proceeds and updates the recorded sha.
     install(root, metaV2, sourcesDir, { force: true });
     const stateAfterForce = readProject(root);
     expect(stateAfterForce.installedDesigns).toHaveLength(1);
     expect(stateAfterForce.installedDesigns[0]!.sourceSha256).toBe(v2Sha);
-    expect(
-      readFileSync(join(root, 'design-md', 'alpha', 'DESIGN.md'), 'utf8'),
-    ).toBe('# Alpha v2\n');
+    expect(readFileSync(join(root, 'design-md', 'alpha', 'DESIGN.md'), 'utf8')).toBe(
+      '# Alpha v2\n',
+    );
   });
 
   it('switchTo uninstalls current and installs new, refuses if current has local edits', () => {
@@ -183,9 +183,7 @@ describe('file-manager', () => {
     expect(readFileSync(alphaInstalled, 'utf8')).toBe('# Alpha EDITED LOCALLY\n');
     const stateAfterRefuse = readProject(root);
     // Both pre-switch installs must remain; nothing was changed.
-    expect(stateAfterRefuse.installedDesigns.map((d) => d.slug).sort()).toEqual(
-      ['alpha', 'beta'],
-    );
+    expect(stateAfterRefuse.installedDesigns.map((d) => d.slug).sort()).toEqual(['alpha', 'beta']);
     // Beta's local copy must still be present and untouched.
     expect(existsSync(join(root, 'design-md', 'beta', 'DESIGN.md'))).toBe(true);
   });
@@ -256,9 +254,7 @@ describe('file-manager', () => {
     expect(state.installedDesigns).toHaveLength(1);
     expect(state.installedDesigns[0]!.sourceSha256).toBe(meta.sha256);
 
-    expect(
-      readFileSync(join(root, 'design-md', 'alpha', 'DESIGN.md'), 'utf8'),
-    ).toBe('# Alpha\n');
+    expect(readFileSync(join(root, 'design-md', 'alpha', 'DESIGN.md'), 'utf8')).toBe('# Alpha\n');
 
     // No leftover tmp files in the .design-md dir.
     const designMdDir = join(root, '.design-md');

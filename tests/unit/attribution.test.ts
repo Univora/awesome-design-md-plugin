@@ -12,7 +12,7 @@ function makeDesign(dir: string, slug: string, attribution?: string) {
   const attr = attribution ? `\n\nAttribution: ${attribution}\n` : '';
   writeFileSync(
     join(sub, 'DESIGN.md'),
-`---
+    `---
 name: ${slug}
 description: x
 category: x

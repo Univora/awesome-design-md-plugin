@@ -8,13 +8,17 @@ export interface ListOptions {
   stderr?: (s: string) => void;
 }
 
-const out = (stdout: (s: string) => void) => (line = ''): void => {
-  stdout(line + '\n');
-};
+const out =
+  (stdout: (s: string) => void) =>
+  (line = ''): void => {
+    stdout(line + '\n');
+  };
 
-const err = (stderr: (s: string) => void) => (line: string): void => {
-  stderr(line + '\n');
-};
+const err =
+  (stderr: (s: string) => void) =>
+  (line: string): void => {
+    stderr(line + '\n');
+  };
 
 function formatDesign(d: DesignMeta): string {
   const tagStr = d.tags.length > 0 ? `  [${d.tags.join(', ')}]` : '';

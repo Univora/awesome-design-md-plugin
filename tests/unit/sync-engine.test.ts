@@ -79,7 +79,9 @@ function buildFetchStub(opts: FixtureOptions): typeof fetch {
     if (url === `${API}/contents/`) {
       return jsonResponse(tree);
     }
-    const contentsMatch = url.match(new RegExp(`^${API.replace(/\//g, '\\/')}\\/contents\\/([^/]+)\\/DESIGN\\.md$`));
+    const contentsMatch = url.match(
+      new RegExp(`^${API.replace(/\//g, '\\/')}\\/contents\\/([^/]+)\\/DESIGN\\.md$`),
+    );
     if (contentsMatch) {
       const slug = contentsMatch[1]!;
       return jsonResponse({
@@ -89,7 +91,9 @@ function buildFetchStub(opts: FixtureOptions): typeof fetch {
         encoding: 'base64',
       });
     }
-    const rawMatch = url.match(new RegExp(`^${RAW.replace(/\//g, '\\/')}\\/([^/]+)\\/DESIGN\\.md$`));
+    const rawMatch = url.match(
+      new RegExp(`^${RAW.replace(/\//g, '\\/')}\\/([^/]+)\\/DESIGN\\.md$`),
+    );
     if (rawMatch) {
       return textResponse(body(rawMatch[1]!));
     }
@@ -291,7 +295,11 @@ describe('sync-engine', () => {
     const fetchMock = buildFetchStub({ slugs: ['alpha'] });
     await sync({ sourcesDir, offline: false, fetch: fetchMock });
 
-    const cat = readCatalog(sourcesDir) as Array<{ slug: string; category: string; tags: string[] }>;
+    const cat = readCatalog(sourcesDir) as Array<{
+      slug: string;
+      category: string;
+      tags: string[];
+    }>;
     expect(cat[0]!.category).toBe('fintech');
     expect(cat[0]!.tags).toEqual(['x', 'y']);
   });

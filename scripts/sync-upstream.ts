@@ -27,6 +27,11 @@ if (report.errors.length > 0) {
 }
 
 if (report.status === 'error') process.exit(1);
-if (report.status === 'partial' && report.errors.length > 0 && report.added.length === 0 && report.updated.length === 0) {
+if (
+  report.status === 'partial' &&
+  report.errors.length > 0 &&
+  report.added.length === 0 &&
+  report.updated.length === 0
+) {
   process.exit(2);
 }

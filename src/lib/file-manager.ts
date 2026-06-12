@@ -1,10 +1,4 @@
-import {
-  readFileSync,
-  writeFileSync,
-  existsSync,
-  mkdirSync,
-  rmSync,
-} from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { readProject, writeProject } from './state-store.js';
@@ -40,9 +34,9 @@ function readSourceFileOrUndefined(path: string): string | undefined {
 
 function readSourceDesignOrThrow(slug: string, path: string): string {
   if (!existsSync(path)) {
-    const e = new Error(
-      `Source DESIGN.md not found for ${slug} at ${path}`,
-    ) as Error & { code: 'DESIGN_NOT_FOUND' };
+    const e = new Error(`Source DESIGN.md not found for ${slug} at ${path}`) as Error & {
+      code: 'DESIGN_NOT_FOUND';
+    };
     e.code = 'DESIGN_NOT_FOUND';
     throw e;
   }
@@ -90,11 +84,7 @@ function removeAgentsSection(projectRoot: string, slug: string): void {
   writeFileSync(agentsPath, stripped);
 }
 
-function assertLocalClean(
-  projectRoot: string,
-  slug: string,
-  expectedSha: string,
-): void {
+function assertLocalClean(projectRoot: string, slug: string, expectedSha: string): void {
   const localPath = join(designDir(projectRoot, slug), 'DESIGN.md');
   if (!existsSync(localPath)) {
     // Already gone; nothing to compare.
@@ -198,11 +188,7 @@ export function install(
  * Refuses with `{ code: 'LOCAL_EDITED' }` if any installed design's
  * local DESIGN.md has been edited since install.
  */
-export function switchTo(
-  projectRoot: string,
-  newDesign: DesignMeta,
-  sourcesDir: string,
-): void {
+export function switchTo(projectRoot: string, newDesign: DesignMeta, sourcesDir: string): void {
   const state = readProject(projectRoot);
   for (const entry of state.installedDesigns) {
     assertLocalClean(projectRoot, String(entry.slug), entry.sourceSha256);
@@ -227,9 +213,9 @@ export function uninstall(projectRoot: string, slug: DesignSlug): void {
   const slugStr = String(slug);
   const entry = state.installedDesigns.find((d) => d.slug === slug);
   if (!entry) {
-    const e = new Error(
-      `Design ${slugStr} is not installed.`,
-    ) as Error & { code: 'DESIGN_NOT_FOUND' };
+    const e = new Error(`Design ${slugStr} is not installed.`) as Error & {
+      code: 'DESIGN_NOT_FOUND';
+    };
     e.code = 'DESIGN_NOT_FOUND';
     throw e;
   }

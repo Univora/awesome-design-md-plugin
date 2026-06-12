@@ -1,9 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import {
-  slugify,
-  tokensToCssVars,
-  inferProjectCategory,
-} from '../../src/lib/derive.js';
+import { slugify, tokensToCssVars, inferProjectCategory } from '../../src/lib/derive.js';
 
 describe('slugify', () => {
   it('lowercases and hyphenates a simple phrase', () => {

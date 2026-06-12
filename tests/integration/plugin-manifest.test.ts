@@ -72,7 +72,11 @@ function listRunExports(indexSource: string): string[] {
     if (m[1] !== undefined) {
       // `export { a, b as c }` form
       for (const part of m[1].split(',')) {
-        const name = part.trim().split(/\s+as\s+/).pop()!.trim();
+        const name = part
+          .trim()
+          .split(/\s+as\s+/)
+          .pop()!
+          .trim();
         if (name.startsWith('run')) out.push(name);
       }
     } else if (m[2] !== undefined && m[2].startsWith('run')) {
@@ -110,11 +114,10 @@ describe('plugin manifest integration', () => {
       const fm = parseFrontmatterBlock(raw);
       expect(fm, `frontmatter missing or invalid in ${file}`).toBeDefined();
       const typed = fm as CommandFrontmatter;
-      expect(
-        typeof typed.description,
-        `description must be a string in ${file}`,
-      ).toBe('string');
-      expect((typed.description as string).length, `description empty in ${file}`).toBeGreaterThan(0);
+      expect(typeof typed.description, `description must be a string in ${file}`).toBe('string');
+      expect((typed.description as string).length, `description empty in ${file}`).toBeGreaterThan(
+        0,
+      );
     }
   });
 

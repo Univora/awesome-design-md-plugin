@@ -57,7 +57,10 @@ export async function runInfo(opts: InfoOptions): Promise<void> {
   stdout(`## Frontmatter (${Object.keys(meta).length} keys)`);
   for (const k of Object.keys(meta)) {
     const v = (meta as Record<string, unknown>)[k];
-    const summary = typeof v === 'object' && v !== null ? `(${Array.isArray(v) ? 'array' : 'object'})` : String(v);
+    const summary =
+      typeof v === 'object' && v !== null
+        ? `(${Array.isArray(v) ? 'array' : 'object'})`
+        : String(v);
     stdout(`  ${k}: ${summary}`);
   }
   stdout('');

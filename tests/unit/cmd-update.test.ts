@@ -54,7 +54,9 @@ function buildFetchStub(slugs: string[]): typeof fetch {
         encoding: 'base64',
       });
     }
-    const rawMatch = url.match(/raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/([^/]+)\/DESIGN\.md$/);
+    const rawMatch = url.match(
+      /raw\.githubusercontent\.com\/[^/]+\/[^/]+\/[^/]+\/([^/]+)\/DESIGN\.md$/,
+    );
     if (rawMatch) {
       return textResponse(designMd(rawMatch[1]![0]!.toUpperCase() + rawMatch[1]!.slice(1)));
     }

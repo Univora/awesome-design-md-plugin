@@ -32,7 +32,9 @@ function nextStepsLine(slug: DesignSlug): string {
   return `Next: open design-md/${slug}/preview.html in a browser. Tell Claude what to build next.`;
 }
 
-export async function runAdd(opts: AddOptions): Promise<{ installed: DesignMeta | null; top: DesignMeta[] }> {
+export async function runAdd(
+  opts: AddOptions,
+): Promise<{ installed: DesignMeta | null; top: DesignMeta[] }> {
   const stdout = outFn(opts.stdout ?? ((s) => process.stdout.write(s)));
   const stderr = errFn(opts.stderr ?? ((s) => process.stderr.write(s)));
   const confirm = opts.confirm ?? (async () => true);

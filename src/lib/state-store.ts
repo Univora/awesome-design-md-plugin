@@ -1,10 +1,4 @@
-import {
-  readFileSync,
-  writeFileSync,
-  renameSync,
-  existsSync,
-  mkdirSync,
-} from 'node:fs';
+import { readFileSync, writeFileSync, renameSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { homedir } from 'node:os';
 import { randomBytes } from 'node:crypto';
@@ -97,9 +91,9 @@ function readJsonWithQuarantine<T>(
     } catch {
       // ignore
     }
-    const e = new Error(
-      `State file at ${filePath} failed schema validation`,
-    ) as Error & { code: 'STATE_CORRUPT' };
+    const e = new Error(`State file at ${filePath} failed schema validation`) as Error & {
+      code: 'STATE_CORRUPT';
+    };
     e.code = 'STATE_CORRUPT';
     throw e;
   }
@@ -114,11 +108,7 @@ function writeJsonAtomic<T>(filePath: string, value: T): void {
 }
 
 export function readProject(root: string): ProjectState {
-  return readJsonWithQuarantine(
-    projectStatePath(root),
-    isValidProjectState,
-    defaultProjectState,
-  );
+  return readJsonWithQuarantine(projectStatePath(root), isValidProjectState, defaultProjectState);
 }
 
 export function writeProject(root: string, state: ProjectState): void {
@@ -126,11 +116,7 @@ export function writeProject(root: string, state: ProjectState): void {
 }
 
 export function readGlobal(globalPath: string = defaultGlobalPath()): UserPreferences {
-  return readJsonWithQuarantine(
-    globalPath,
-    isValidUserPreferences,
-    defaultUserPreferences,
-  );
+  return readJsonWithQuarantine(globalPath, isValidUserPreferences, defaultUserPreferences);
 }
 
 export function writeGlobal(p: UserPreferences, globalPath: string = defaultGlobalPath()): void {

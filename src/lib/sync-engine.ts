@@ -40,9 +40,7 @@ function loadMetaOverlay(sourcesDir: string): MetaOverlay {
       const e = entry as { category?: unknown; tags?: unknown };
       out[slug] = {
         category: typeof e.category === 'string' ? e.category : 'other',
-        tags: Array.isArray(e.tags)
-          ? e.tags.filter((t): t is string => typeof t === 'string')
-          : [],
+        tags: Array.isArray(e.tags) ? e.tags.filter((t): t is string => typeof t === 'string') : [],
       };
     }
     return out;

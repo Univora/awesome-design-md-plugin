@@ -82,9 +82,7 @@ describe('upstream-adapter', () => {
   });
 
   it('throws UPSTREAM_FETCH_FAILED on a 404 response', async () => {
-    const fetchMock = vi
-      .fn()
-      .mockResolvedValueOnce(new Response('Not Found', { status: 404 }));
+    const fetchMock = vi.fn().mockResolvedValueOnce(new Response('Not Found', { status: 404 }));
     const adapter = createUpstreamAdapter({ fetch: fetchMock });
 
     await expect(adapter.fetchFile('does-not-exist', 'DESIGN.md')).rejects.toMatchObject({

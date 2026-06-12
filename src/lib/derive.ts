@@ -30,9 +30,7 @@ export function slugify(s: string): string {
  *   { colors: { primary: "#fff" }, tags: ["a"] }
  *   => { "--colors-primary": "#fff" }
  */
-export function tokensToCssVars(
-  meta: Record<string, unknown>,
-): Record<string, string> {
+export function tokensToCssVars(meta: Record<string, unknown>): Record<string, string> {
   const out: Record<string, string> = {};
   for (const [group, value] of Object.entries(meta)) {
     if (value && typeof value === 'object' && !Array.isArray(value)) {
@@ -42,11 +40,7 @@ export function tokensToCssVars(
   return out;
 }
 
-function flatten(
-  prefix: string,
-  value: unknown,
-  out: Record<string, string>,
-): void {
+function flatten(prefix: string, value: unknown, out: Record<string, string>): void {
   if (value && typeof value === 'object' && !Array.isArray(value)) {
     for (const [k, v] of Object.entries(value as Record<string, unknown>)) {
       flatten(`${prefix}-${k}`, v, out);

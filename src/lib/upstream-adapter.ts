@@ -45,9 +45,9 @@ async function ghFetch(
 }
 
 function fail(status: number, url: string, message: string): Error & { code: ErrorCode } {
-  const err = new Error(
-    `Upstream fetch failed (${status}) for ${url}: ${message}`,
-  ) as Error & { code: ErrorCode };
+  const err = new Error(`Upstream fetch failed (${status}) for ${url}: ${message}`) as Error & {
+    code: ErrorCode;
+  };
   err.code = 'UPSTREAM_FETCH_FAILED';
   return err;
 }
@@ -126,11 +126,12 @@ export function createUpstreamAdapter(opts: UpstreamAdapterOptions = {}): Upstre
     // git blob format: "blob <size>\0<content>" where <size> is the byte
     // length of the content. Using Buffer.byteLength on a string gives the
     // byte length, while a Buffer already holds raw bytes.
-    const size =
-      typeof content === 'string' ? Buffer.byteLength(content, 'utf8') : content.length;
+    const size = typeof content === 'string' ? Buffer.byteLength(content, 'utf8') : content.length;
     const header = Buffer.from(`blob ${size}\0`, 'utf8');
     const body = typeof content === 'string' ? Buffer.from(content, 'utf8') : content;
-    return createHash('sha1').update(Buffer.concat([header, body])).digest('hex');
+    return createHash('sha1')
+      .update(Buffer.concat([header, body]))
+      .digest('hex');
   }
 
   return { fetchCatalog, fetchFile, gitBlobSha1 };

@@ -5,7 +5,7 @@ import {
   existsSync,
   mkdirSync,
 } from 'node:fs';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
 import { homedir } from 'node:os';
 import { randomBytes } from 'node:crypto';
 import type { ProjectState, UserPreferences } from './types.js';
@@ -50,7 +50,7 @@ function isValidUserPreferences(value: unknown): value is UserPreferences {
 }
 
 function ensureDir(filePath: string): void {
-  const dir = filePath.substring(0, filePath.lastIndexOf('/'));
+  const dir = dirname(filePath);
   if (dir && !existsSync(dir)) {
     mkdirSync(dir, { recursive: true });
   }

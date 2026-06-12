@@ -27,6 +27,12 @@ export interface UserPreferences {
   defaultSlug?: DesignSlug;
 }
 
+export interface ProjectContext {
+  framework?: string;
+  category?: string;
+  keywords?: string[];
+}
+
 export type ErrorCode =
   | 'DESIGN_NOT_FOUND'
   | 'INSTALL_CONFLICT'

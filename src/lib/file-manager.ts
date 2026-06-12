@@ -38,6 +38,17 @@ function readSourceFileOrUndefined(path: string): string | undefined {
   return readFileSync(path, 'utf8');
 }
 
+function readSourceDesignOrThrow(slug: string, path: string): string {
+  if (!existsSync(path)) {
+    const e = new Error(
+      `Source DESIGN.md not found for ${slug} at ${path}`,
+    ) as Error & { code: 'DESIGN_NOT_FOUND' };
+    e.code = 'DESIGN_NOT_FOUND';
+    throw e;
+  }
+  return readFileSync(path, 'utf8');
+}
+
 function writeInstalledFile(filePath: string, contents: string): void {
   mkdirSync(dirname(filePath), { recursive: true });
   writeFileSync(filePath, contents);
@@ -140,7 +151,7 @@ export function install(
 
   const designMdSrc = join(sourceDesignDir, 'DESIGN.md');
   const designMdDest = join(destDesignDir, 'DESIGN.md');
-  const designBody = readFileSync(designMdSrc, 'utf8');
+  const designBody = readSourceDesignOrThrow(slug, designMdSrc);
   writeInstalledFile(designMdDest, designBody);
 
   for (const name of ['tokens.css', 'preview.html']) {
@@ -216,8 +227,11 @@ export function uninstall(projectRoot: string, slug: DesignSlug): void {
   const slugStr = String(slug);
   const entry = state.installedDesigns.find((d) => d.slug === slug);
   if (!entry) {
-    // No-op: nothing installed.
-    return;
+    const e = new Error(
+      `Design ${slugStr} is not installed.`,
+    ) as Error & { code: 'DESIGN_NOT_FOUND' };
+    e.code = 'DESIGN_NOT_FOUND';
+    throw e;
   }
   assertLocalClean(projectRoot, slugStr, entry.sourceSha256);
 

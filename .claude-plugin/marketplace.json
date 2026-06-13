@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "awesome-design-md-plugin-dev",
-  "description": "Local dev marketplace for the awesome-design-md-plugin project",
+  "name": "awesome-design-md-plugin",
+  "description": "Marketplace for the awesome-design-md-plugin project (works for both local dev and public install)",
   "owner": {
     "name": "awesome-design-md-plugin maintainers"
   },

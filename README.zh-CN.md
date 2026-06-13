@@ -39,10 +39,10 @@ claude plugin install design-md@awesome-design-md-plugin
 git clone https://github.com/Univora/awesome-design-md-plugin.git
 cd awesome-design-md-plugin
 claude plugin marketplace add ./
-claude plugin install design-md@awesome-design-md-plugin-dev
+claude plugin install design-md@awesome-design-md-plugin
 ```
 
-本地开发市场名（`awesome-design-md-plugin-dev`）与公开市场名（`awesome-design-md-plugin`）不同，避免在同一个 Claude Code 实例中冲突。
+本地开发和公开安装共用同一个市场名（`awesome-design-md-plugin`）。Claude Code 不允许重名市场，所以在 dev 和 public 之间切换时，需要先 `claude plugin marketplace remove awesome-design-md-plugin` 再 add。
 
 ### 验证
 

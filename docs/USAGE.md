@@ -42,10 +42,10 @@ Then from your project root, run `/design-md`.
 git clone https://github.com/Univora/awesome-design-md-plugin.git
 cd awesome-design-md-plugin
 claude plugin marketplace add ./
-claude plugin install design-md@awesome-design-md-plugin-dev
+claude plugin install design-md@awesome-design-md-plugin
 ```
 
-The local dev marketplace (`awesome-design-md-plugin-dev`) uses a different name from the public one (`awesome-design-md-plugin`) so the two never collide on the same Claude Code install.
+Both the local dev install and the public install use the same marketplace name (`awesome-design-md-plugin`). Claude Code only allows one marketplace per name, so remove the other (`claude plugin marketplace remove awesome-design-md-plugin`) before switching between dev and public.
 
 ### Verify
 

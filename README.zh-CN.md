@@ -1,4 +1,4 @@
-# awesome-design-md-skill
+# awesome-design-md-plugin
 
 > 一个 Claude Code 插件，封装上游的
 > [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) 语料库

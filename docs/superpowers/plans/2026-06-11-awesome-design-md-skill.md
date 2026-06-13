@@ -1,4 +1,4 @@
-# awesome-design-md-skill Implementation Plan
+# awesome-design-md-plugin Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -8,14 +8,14 @@
 
 **Tech Stack:** TypeScript, tsx, vitest, zod, gray-matter, colord, yaml, proper-lockfile, eslint, prettier, GitHub Actions, release-please.
 
-**Spec:** `docs/superpowers/specs/2026-06-11-awesome-design-md-skill-design.md`. This plan references spec sections; design decisions live there.
+**Spec:** `docs/superpowers/specs/2026-06-11-awesome-design-md-plugin-design.md`. This plan references spec sections; design decisions live there.
 
 ---
 
 ## File Structure
 
 ```
-awesome-design-md-skill/
+awesome-design-md-plugin/
 ├── .claude-plugin/plugin.json
 ├── commands/*.md                       (7 user-facing command files)
 ├── src/
@@ -55,10 +55,10 @@ awesome-design-md-skill/
 - [ ] **Step 1: Initialize git**
 
 ```bash
-cd /Users/wangcj/code/source/awesome-design-md-skill
+cd /Users/wangcj/code/source/awesome-design-md-plugin
 git init
 git config user.email "maintainer@example.com"
-git config user.name "awesome-design-md-skill maintainer"
+git config user.name "awesome-design-md-plugin maintainer"
 git branch -M main
 ```
 
@@ -96,7 +96,7 @@ Assisted-by: Claude (Anthropic)"
 
 ```json
 {
-  "name": "awesome-design-md-skill",
+  "name": "awesome-design-md-plugin",
   "version": "0.1.0",
   "description": "Claude Code plugin wrapping VoltAgent/awesome-design-md",
   "type": "module",
@@ -209,13 +209,13 @@ Assisted-by: Claude (Anthropic)"
 
 - [ ] **Step 1: Write MIT LICENSE (always use the standard template; do NOT copy upstream verbatim)**
 
-The wrapper project's LICENSE must attribute to "The awesome-design-md-skill authors", not VoltAgent.
+The wrapper project's LICENSE must attribute to "The awesome-design-md-plugin authors", not VoltAgent.
 The bundled upstream content is attributed separately in `NOTICE` and per-design NOTICE files.
 
 ```text
 MIT License
 
-Copyright (c) 2026 The awesome-design-md-skill authors
+Copyright (c) 2026 The awesome-design-md-plugin authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -239,8 +239,8 @@ SOFTWARE.
 - [ ] **Step 2: Write `NOTICE`**
 
 ```text
-awesome-design-md-skill
-Copyright 2026 The awesome-design-md-skill authors
+awesome-design-md-plugin
+Copyright 2026 The awesome-design-md-plugin authors
 
 This product includes software and design content developed as a derivative
 of VoltAgent/awesome-design-md (https://github.com/VoltAgent/awesome-design-md),
@@ -934,12 +934,12 @@ jobs:
 
 ```json
 {
-  "name": "awesome-design-md-skill",
+  "name": "awesome-design-md-plugin",
   "version": "0.1.0",
   "description": "Wrap VoltAgent/awesome-design-md and apply a DESIGN.md to your project.",
   "license": "MIT",
-  "author": { "name": "awesome-design-md-skill maintainers" },
-  "homepage": "https://github.com/<owner>/awesome-design-md-skill",
+  "author": { "name": "awesome-design-md-plugin maintainers" },
+  "homepage": "https://github.com/<owner>/awesome-design-md-plugin",
   "keywords": ["claude-code", "design-system", "design-tokens", "awesome-design-md"]
 }
 ```
@@ -1189,7 +1189,7 @@ git push origin main --tags
 
 ## Execution Handoff
 
-Plan complete and saved to `docs/superpowers/plans/2026-06-11-awesome-design-md-skill.md`. Two execution options:
+Plan complete and saved to `docs/superpowers/plans/2026-06-11-awesome-design-md-plugin.md`. Two execution options:
 
 1. **Subagent-Driven (recommended)** — I dispatch a fresh subagent per task, review between tasks, fast iteration
 2. **Inline Execution** — Execute tasks in this session using executing-plans, batch execution with checkpoints

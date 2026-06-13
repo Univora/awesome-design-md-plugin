@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in `awesome-design-md-skill`. This is a thin Claude
+Thanks for your interest in `awesome-design-md-plugin`. This is a thin Claude
 Code plugin wrapping the upstream
 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 corpus (MIT). Most contributions fall into one of three buckets — pick the
@@ -11,8 +11,8 @@ one that matches your change.
 ## Setup
 
 ```bash
-git clone https://github.com/<you>/awesome-design-md-skill
-cd awesome-design-md-skill
+git clone https://github.com/<you>/awesome-design-md-plugin
+cd awesome-design-md-plugin
 pnpm install
 pnpm test            # all tests should pass
 ```

@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢关注 `awesome-design-md-skill`。这是一个 Claude Code 插件，封装上游的
+感谢关注 `awesome-design-md-plugin`。这是一个 Claude Code 插件，封装上游的
 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)
 语料库（MIT）。绝大多数贡献可以归入三类 —— 找到你这次改动所属的那一类即可。
 
@@ -9,8 +9,8 @@
 ## 准备环境
 
 ```bash
-git clone https://github.com/<you>/awesome-design-md-skill
-cd awesome-design-md-skill
+git clone https://github.com/<you>/awesome-design-md-plugin
+cd awesome-design-md-plugin
 pnpm install
 pnpm test            # 所有测试应通过
 ```

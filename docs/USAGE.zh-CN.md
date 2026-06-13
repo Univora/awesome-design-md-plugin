@@ -142,4 +142,4 @@ GITHUB_TOKEN=<你的 token> pnpm sync
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — 5 层架构、数据流、MIT 合规模型。
 - `commands/*.md` — 每个命令在会话内行为的真实来源。
-- `docs/superpowers/specs/2026-06-11-awesome-design-md-skill-design.md` — 完整设计 spec。
+- `docs/superpowers/specs/2026-06-11-awesome-design-md-plugin-design.md` — 完整设计 spec。

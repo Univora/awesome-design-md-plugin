@@ -3,7 +3,7 @@
 A 5-layer plugin that wraps the upstream `VoltAgent/awesome-design-md`
 corpus. Each layer has a single responsibility and is independently
 testable. This document is the *distilled* version of the design spec
-— see `docs/superpowers/specs/2026-06-11-awesome-design-md-skill-design.md`
+— see `docs/superpowers/specs/2026-06-11-awesome-design-md-plugin-design.md`
 for the full rationale.
 
 ## The 5 layers
@@ -121,5 +121,5 @@ that runs on demand, this is invisible.
 ## See also
 
 - [USAGE.md](USAGE.md) — how to use the plugin.
-- `docs/superpowers/specs/2026-06-11-awesome-design-md-skill-design.md` — the full design spec, including deferred decisions and risks.
+- `docs/superpowers/specs/2026-06-11-awesome-design-md-plugin-design.md` — the full design spec, including deferred decisions and risks.
 - `commands/*.md` — the user-facing command files.

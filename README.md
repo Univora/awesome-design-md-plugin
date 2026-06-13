@@ -1,4 +1,4 @@
-# awesome-design-md-skill
+# awesome-design-md-plugin
 
 > A Claude Code plugin that wraps the upstream
 > [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) corpus

@@ -1,9 +1,9 @@
 {
-  "name": "awesome-design-md-skill",
+  "name": "awesome-design-md-plugin",
   "version": "0.1.0",
   "description": "Wrap VoltAgent/awesome-design-md and apply a DESIGN.md to your project.",
   "license": "MIT",
-  "author": { "name": "awesome-design-md-skill maintainers" },
-  "homepage": "https://github.com/<owner>/awesome-design-md-skill",
+  "author": { "name": "awesome-design-md-plugin maintainers" },
+  "homepage": "https://github.com/Univora/awesome-design-md-plugin",
   "keywords": ["claude-code", "design-system", "design-tokens", "awesome-design-md"]
 }

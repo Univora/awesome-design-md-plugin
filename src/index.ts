@@ -1,5 +1,5 @@
 /**
- * Public entry point for the awesome-design-md-skill plugin.
+ * Public entry point for the awesome-design-md-plugin plugin.
  *
  * L3 modules and L2 command run* functions are re-exported from here so
  * that user-facing `commands/*.md` files (and any other consumers) can

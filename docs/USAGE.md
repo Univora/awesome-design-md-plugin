@@ -152,4 +152,4 @@ The plugin never modifies upstream content. We redistribute
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — 5-layer architecture, data flow, MIT compliance model.
 - `commands/*.md` — the source of truth for each command's in-session behavior.
-- `docs/superpowers/specs/2026-06-11-awesome-design-md-skill-design.md` — the full design spec.
+- `docs/superpowers/specs/2026-06-11-awesome-design-md-plugin-design.md` — the full design spec.

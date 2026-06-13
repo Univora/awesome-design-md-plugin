@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "awesome-design-md-plugin-dev",
+  "description": "Local dev marketplace for the awesome-design-md-plugin project",
+  "owner": {
+    "name": "awesome-design-md-plugin maintainers"
+  },
+  "plugins": [
+    {
+      "name": "design-md",
+      "description": "Wrap VoltAgent/awesome-design-md and apply a DESIGN.md to your project.",
+      "source": "./",
+      "homepage": "https://github.com/Univora/awesome-design-md-plugin"
+    }
+  ]
+}

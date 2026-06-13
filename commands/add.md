@@ -1,17 +1,19 @@
 ---
-description: Recommend a design and install it into the project.
+description: Alias for /design-md:apply — recommend and install a design into the project.
 argument-hint: (no arguments)
 ---
 
 # /design-md:add
 
-When to use: when the project has no design installed yet and you want the recommender to pick one.
+> **Alias for [`/design-md:apply`](./apply.md).** Both slash commands invoke the same `runApply` helper in `src/cmd/apply.ts`; the in-session behavior is identical. Prefer `/design-md:apply` in new docs — `/design-md:add` is kept for back-compat with the old command name.
+
+When to use: same as `/design-md:apply` — when the project has no design installed yet and you want the recommender to pick one.
 
 Examples:
 
 ```
 /design-md:add
-/design-md:add
+/design-md:apply
 ```
 
-What it does: loads the catalog, scores it against the current `ProjectContext` and recent preferences, shows the top candidate plus alternatives, asks for confirmation, then calls `file-manager.install` and updates project + global state. Throws `INSTALL_CONFLICT` if a design is already installed — use `switch` instead.
+What it does: see [`/design-md:apply`](./apply.md). The catalog load, recommender, install, and state write all happen inside `runApply`; this slash command is just a second entry-point to it.

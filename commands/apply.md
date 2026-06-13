@@ -14,4 +14,4 @@ Examples:
 /design-md
 ```
 
-What it does: detects the project context (framework, category), runs the recommender against the local catalog, surfaces the top match plus up to three alternatives, and (after you confirm) installs the design, writes project + global state, and prints the next step (`open design-md/<slug>/preview.html`).
+What it does: builds a `ProjectContext` for the current project, calls the deterministic `runApply` helper in `src/cmd/apply.ts`, surfaces the top candidate plus the alternatives it returns, asks the user to confirm, and then reports the `next` line that `runApply` prints. The catalog load, recommender, install, and state write all happen inside `runApply` — do not re-implement them in this session.

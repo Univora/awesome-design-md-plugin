@@ -96,13 +96,13 @@ awesome-design-md-plugin/
 ├── .claude-plugin/
 │   └── plugin.json
 ├── commands/
-│   ├── design-md.md                 # /design-md (default: add or status)
-│   ├── design-md-add.md
-│   ├── design-md-switch.md
-│   ├── design-md-remove.md
-│   ├── design-md-update.md
-│   ├── design-md-list.md
-│   └── design-md-info.md
+│   ├── apply.md                       # /design-md:apply (apply a DESIGN.md)
+│   ├── add.md
+│   ├── switch.md
+│   ├── remove.md
+│   ├── update.md
+│   ├── list.md
+│   └── info.md
 ├── src/
 │   ├── index.ts                     # L2: entrypoint
 │   ├── cmd/

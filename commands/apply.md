@@ -3,7 +3,7 @@ description: Get a design-system recommendation and apply it to the current proj
 argument-hint: (no arguments)
 ---
 
-# /design-md
+# /design-md:apply
 
 When to use: when you want to apply a curated `DESIGN.md` to the current project for the first time.
 

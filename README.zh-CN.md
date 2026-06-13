@@ -17,6 +17,41 @@
 在浏览器中打开 `design-md/<slug>/preview.html`，即可看到该设计用示例内容
 渲染的效果。
 
+## 安装
+
+### 前置条件
+
+- 支持 `claude plugin` CLI 的 Claude Code 版本（marketplace / install 命令随近期版本提供）
+- 能访问 `github.com` 的网络
+
+### 从公开市场安装（推荐普通用户）
+
+```bash
+claude plugin marketplace add Univora/awesome-design-md-plugin
+claude plugin install design-md@awesome-design-md-plugin
+```
+
+然后在你的项目根目录运行 `/design-md` 即可。
+
+### 从本地克隆安装（开发用）
+
+```bash
+git clone https://github.com/Univora/awesome-design-md-plugin.git
+cd awesome-design-md-plugin
+claude plugin marketplace add ./
+claude plugin install design-md@awesome-design-md-plugin-dev
+```
+
+本地开发市场名（`awesome-design-md-plugin-dev`）与公开市场名（`awesome-design-md-plugin`）不同，避免在同一个 Claude Code 实例中冲突。
+
+### 验证
+
+```bash
+claude plugin list
+```
+
+列表中应出现 `design-md`。
+
 ## 命令
 
 | 命令 | 作用 |

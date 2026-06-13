@@ -19,6 +19,41 @@ and `preview.html` into `design-md/<slug>/`. Open
 `design-md/<slug>/preview.html` to see the design rendered with sample
 content.
 
+## Install
+
+### Prerequisites
+
+- Claude Code with `claude plugin` CLI support (the marketplace / install commands ship in current versions)
+- Network access to `github.com`
+
+### From the public marketplace (recommended for users)
+
+```bash
+claude plugin marketplace add Univora/awesome-design-md-plugin
+claude plugin install design-md@awesome-design-md-plugin
+```
+
+Then from your project root, run `/design-md`.
+
+### From a local clone (for development)
+
+```bash
+git clone https://github.com/Univora/awesome-design-md-plugin.git
+cd awesome-design-md-plugin
+claude plugin marketplace add ./
+claude plugin install design-md@awesome-design-md-plugin-dev
+```
+
+The local dev marketplace (`awesome-design-md-plugin-dev`) uses a different name from the public one (`awesome-design-md-plugin`) so the two never collide on the same Claude Code install.
+
+### Verify
+
+```bash
+claude plugin list
+```
+
+`design-md` should appear in the list.
+
 ## Commands
 
 | Command | What it does |

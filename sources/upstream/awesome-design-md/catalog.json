@@ -11,7 +11,7 @@
       "white-canvas",
       "friendly"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/airbnb/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/airbnb/DESIGN.md",
     "sha256": "456fc3b7586a3b62300117a7e3b356415e8f76306a8a7af7eb0a3ffea7f461f5"
   },
   {
@@ -26,7 +26,7 @@
       "saas",
       "collaborative"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/airtable/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/airtable/DESIGN.md",
     "sha256": "bb1a3445780ad642619bf2bf72df65db5072c89f534dfd762ee25edbc1552d39"
   },
   {
@@ -41,7 +41,7 @@
       "minimalist",
       "photographic"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/apple/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/apple/DESIGN.md",
     "sha256": "a3965b0526ff9b20a573acc4fd2d0cbe6dd98a625013666eb472b6ed1e068e6d"
   },
   {
@@ -56,7 +56,7 @@
       "dark-canvas",
       "trading"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/binance/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/binance/DESIGN.md",
     "sha256": "2f8eb7a97abe69f550f15c81114ca661f9e81b59a6b93e166c61617b1ecb37c4"
   },
   {
@@ -71,7 +71,7 @@
       "performance",
       "european"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/bmw/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/bmw/DESIGN.md",
     "sha256": "d532e1fa74bfb32d94bd0563955556fbefff435034ba73c3f41364b9722e6a9d"
   },
   {
@@ -86,7 +86,7 @@
       "luxury",
       "editorial"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/bmw-m/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/bmw-m/DESIGN.md",
     "sha256": "979121c742b306b93a13e24baf27408a5549a5dc84fbf81ed17ae74413c5e79b"
   },
   {
@@ -101,7 +101,7 @@
       "premium",
       "editorial"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/bugatti/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/bugatti/DESIGN.md",
     "sha256": "ea8b889d7bcd6fbdc666cc5e72c2ba6bb6b4225a7e57b29246c73f991d6cefbb"
   },
   {
@@ -116,7 +116,7 @@
       "developer-tool",
       "open-source"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/cal/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/cal/DESIGN.md",
     "sha256": "fecc520b2d030b5f2f3773676baca57abeef648a3a6cf545e0f1a787d8dccbee"
   },
   {
@@ -131,7 +131,7 @@
       "conversational",
       "anthropic"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/claude/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/claude/DESIGN.md",
     "sha256": "2f31b013ac6a4f9e83aa168c3c446ef4ffd23c334c8f2c677e8f76ee5f8ca907"
   },
   {
@@ -146,7 +146,7 @@
       "saas",
       "b2b"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/clay/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/clay/DESIGN.md",
     "sha256": "67813c02a7674d9535e50e5d14d81295279feacefebc607c45e11178906de420"
   },
   {
@@ -161,7 +161,7 @@
       "technical",
       "performance"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/clickhouse/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/clickhouse/DESIGN.md",
     "sha256": "da38999b34725b4eacf764934c503f8696af2d907bb7b1b985474d611fd5b603"
   },
   {
@@ -176,7 +176,7 @@
       "technical",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/cohere/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/cohere/DESIGN.md",
     "sha256": "83ff26eedbfa69c3a63997a99f0a6d0ab7b43e58b8462f34c5750301423a0490"
   },
   {
@@ -191,7 +191,7 @@
       "trading",
       "consumer"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/coinbase/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/coinbase/DESIGN.md",
     "sha256": "cc6f2904be96d977d65ee08c062daee8fb39d0612773022635e924231ec8052b"
   },
   {
@@ -206,7 +206,7 @@
       "technical",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/composio/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/composio/DESIGN.md",
     "sha256": "4979efdedf946ed1c2bcb619cb07566f4780b11396bb367eca90246c2a25c71b"
   },
   {
@@ -221,7 +221,7 @@
       "ide",
       "productivity"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/cursor/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/cursor/DESIGN.md",
     "sha256": "331b80782fb115e521687efd372614ee2a94a3ceb33e85c6d0ded565bb90e2d4"
   },
   {
@@ -236,7 +236,7 @@
       "vintage",
       "1990s"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/dell-1996/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/dell-1996/DESIGN.md",
     "sha256": "b59d3d36eda0ce51f08fd0db3e6267f44f6472c8e2e7eff984f50de5f30edcfc"
   },
   {
@@ -251,7 +251,7 @@
       "minimalist",
       "creative"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/elevenlabs/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/elevenlabs/DESIGN.md",
     "sha256": "d3506102383c1c5e6b982383df0391500b1a938b07d456720c49653255aa75c5"
   },
   {
@@ -266,7 +266,7 @@
       "open-source",
       "framework"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/expo/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/expo/DESIGN.md",
     "sha256": "9318bfef0bb226be505c97f397d9fb09d537277f17d2db66c084e2802ed547f5"
   },
   {
@@ -281,7 +281,7 @@
       "motorsport",
       "performance"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/ferrari/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/ferrari/DESIGN.md",
     "sha256": "f7fe47aeafd0d993d9c0e38bfb8de8ac8c9863a4d9ff4707d745dd89fc114b96"
   },
   {
@@ -296,7 +296,7 @@
       "collaboration",
       "creative"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/figma/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/figma/DESIGN.md",
     "sha256": "44e651a7f313b7ede9c5d02f5993b440ec6c2cfa69521474016ad8ddb87aa5d4"
   },
   {
@@ -311,7 +311,7 @@
       "animation",
       "web-builder"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/framer/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/framer/DESIGN.md",
     "sha256": "a009931a9be13c6ab7801d3b061b7bb622a92ee03e3268453b5f97ffdb97739d"
   },
   {
@@ -326,7 +326,7 @@
       "enterprise",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/hashicorp/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/hashicorp/DESIGN.md",
     "sha256": "2d0a864ef7bbbd366076f378b0b7a289a8b068721a66d32c1ae7c97a86ee3f9d"
   },
   {
@@ -341,7 +341,7 @@
       "technology",
       "enterprise"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/hp/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/hp/DESIGN.md",
     "sha256": "8887ad4136319667be28d1d56fa518eabc0f0ea0425c492dccb0db710caac612"
   },
   {
@@ -356,7 +356,7 @@
       "technology",
       "consulting"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/ibm/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/ibm/DESIGN.md",
     "sha256": "7fc7f798b8511dd44315716dbdeace7b6d7e56a07748c442ff050f238906e32a"
   },
   {
@@ -371,7 +371,7 @@
       "communication",
       "ai"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/intercom/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/intercom/DESIGN.md",
     "sha256": "8c59c8e22b81c4821349d5cb1e94e6bb2f661d6d0dd428ce721adfbf3c6530f5"
   },
   {
@@ -386,7 +386,7 @@
       "trading",
       "white-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/kraken/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/kraken/DESIGN.md",
     "sha256": "cb50cfc7baa6b2961b84dae7a69c5c6d82a59f9953f0df0f22b3b2855ca0e2e2"
   },
   {
@@ -401,7 +401,7 @@
       "dramatic",
       "performance"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/lamborghini/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/lamborghini/DESIGN.md",
     "sha256": "23fc844cd2521f81f2e601ab1e8d2cc7270fd536dbb047d01c487bd7d10840a4"
   },
   {
@@ -416,7 +416,7 @@
       "minimalist",
       "developer-tool"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/linear.app/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/linear.app/DESIGN.md",
     "sha256": "5248929e71a74ad71614777c2332ae563d31f8bb3858881f00f89ba9ad01fd15"
   },
   {
@@ -431,7 +431,7 @@
       "cream",
       "app-builder"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/lovable/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/lovable/DESIGN.md",
     "sha256": "0cdacd9472b71d06a48ad630272a556d81e35292aa460675b7b929db9dd9678b"
   },
   {
@@ -446,7 +446,7 @@
       "orange-accent",
       "corporate"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/mastercard/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/mastercard/DESIGN.md",
     "sha256": "33bbb500493e4f394c1164aad35781d753bb4253ae196559001d896595b3ee30"
   },
   {
@@ -461,7 +461,7 @@
       "blue-accent",
       "white-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/meta/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/meta/DESIGN.md",
     "sha256": "35e9fd9afe909ad60a55734ba901bff3babe2628f5f2025e7a716cd2579645e5"
   },
   {
@@ -476,7 +476,7 @@
       "model",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/minimax/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/minimax/DESIGN.md",
     "sha256": "cb64aada6dbb35d5c6d61a0d0c7f1de0e008c397a2d89d5fe6f626ab8e3c2188"
   },
   {
@@ -491,7 +491,7 @@
       "saas",
       "developer-experience"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/mintlify/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/mintlify/DESIGN.md",
     "sha256": "f956645a7b9db13977f5d863f0ca7df0ce2dd4beff8745f52a5afd0e2d9e9041"
   },
   {
@@ -506,7 +506,7 @@
       "yellow-accent",
       "saas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/miro/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/miro/DESIGN.md",
     "sha256": "d1cba1e3d591b5db721daa1b8ab3f8f4874bb9f4d0514b702b72ef2c143e10c4"
   },
   {
@@ -521,7 +521,7 @@
       "european",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/mistral.ai/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/mistral.ai/DESIGN.md",
     "sha256": "d4b9c8e837227fd4309bb4c6ec729ff6c38133b2b5c6f511595a804c3a97b346"
   },
   {
@@ -536,7 +536,7 @@
       "nosql",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/mongodb/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/mongodb/DESIGN.md",
     "sha256": "56bfd18b04f70d4d85b469c7ad3031cd347a94391d8009c9b0429d89ebab6cf9"
   },
   {
@@ -551,7 +551,7 @@
       "athletic",
       "retail"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/nike/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/nike/DESIGN.md",
     "sha256": "c487c0b81ee99ef05ede077014a1402d36295205f54be77501282be01c478de5"
   },
   {
@@ -566,7 +566,7 @@
       "vintage",
       "1990s"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/nintendo-2001/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/nintendo-2001/DESIGN.md",
     "sha256": "2426a417f22edfad7ba553c4bbedc4eac884cfe6d6ec3aacf0defa2f8fbb4196"
   },
   {
@@ -581,7 +581,7 @@
       "collaborative",
       "ai"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/notion/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/notion/DESIGN.md",
     "sha256": "0757f568b4bd779ca3ccc6bb62a3cd99ca603f4adb606e2a3a0580c74e2bbf7e"
   },
   {
@@ -596,7 +596,7 @@
       "technical",
       "performance"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/nvidia/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/nvidia/DESIGN.md",
     "sha256": "c835a88750ca24d88f49b0c045ed79d28e3bd0b1e2dae26989280620571ad69d"
   },
   {
@@ -611,7 +611,7 @@
       "open-source",
       "white-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/ollama/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/ollama/DESIGN.md",
     "sha256": "1babc3f880290564c9638fa86b14cf1e1fe4ebcf3a017da46efb6c768dd08b7c"
   },
   {
@@ -626,7 +626,7 @@
       "cream",
       "minimalist"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/opencode.ai/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/opencode.ai/DESIGN.md",
     "sha256": "37bee081421726daf09770249aa6257ed24122fcf8b29cd48ec5a8e3e7cbf5b9"
   },
   {
@@ -641,7 +641,7 @@
       "discovery",
       "warm-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/pinterest/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/pinterest/DESIGN.md",
     "sha256": "0fb3c15cada432753a9d9aa56ca08ade6270acc6fa3d37338ab3699def5fc5fc"
   },
   {
@@ -656,7 +656,7 @@
       "photographic",
       "premium"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/playstation/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/playstation/DESIGN.md",
     "sha256": "b7bdd7e7b3e44b01e45c09b99723373d41f0e4b15afde8be48ffe20e19336635"
   },
   {
@@ -671,7 +671,7 @@
       "illustrated",
       "open-source"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/posthog/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/posthog/DESIGN.md",
     "sha256": "2c620489e1fdd7acf31f0810c0374d726c8aed4aa8a4177c184361ddf80bfc0a"
   },
   {
@@ -686,7 +686,7 @@
       "developer-tool",
       "minimalist"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/raycast/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/raycast/DESIGN.md",
     "sha256": "2cca2b2929ae1f8090684734e2f6876228c372a2b5c1d3aa48c7366a4fe421df"
   },
   {
@@ -701,7 +701,7 @@
       "european",
       "mass-market"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/renault/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/renault/DESIGN.md",
     "sha256": "8ddb1e6264b629def3178c77df9be330583e58b4844db178241dbaf91b339e5c"
   },
   {
@@ -716,7 +716,7 @@
       "orange-accent",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/replicate/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/replicate/DESIGN.md",
     "sha256": "9232ce8e036b825151b81f411b44404e687d89bb391a805da772e308bbbfe68c"
   },
   {
@@ -731,7 +731,7 @@
       "editorial",
       "api"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/resend/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/resend/DESIGN.md",
     "sha256": "6ff909d9c99d62201c3a7e1a53e7c9f99a8ca351b8d7f28f517f7ef3fc4c75fb"
   },
   {
@@ -746,7 +746,7 @@
       "financial-app",
       "blue-accent"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/revolut/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/revolut/DESIGN.md",
     "sha256": "9a39b62295b90c100bfce16778c4b4a2991320657394d605d26d14ef709c27df"
   },
   {
@@ -761,7 +761,7 @@
       "photographic",
       "media"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/runwayml/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/runwayml/DESIGN.md",
     "sha256": "fac0302fca88c41e9002017f818b299d2fd62a3f576aa4dc93fc65004b7a4d8f"
   },
   {
@@ -776,7 +776,7 @@
       "content",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/sanity/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/sanity/DESIGN.md",
     "sha256": "768618baefdc31768f29bd4b294136e07acfcddc0b3c1406288f7e2c04b5fd31"
   },
   {
@@ -791,7 +791,7 @@
       "observability",
       "playful"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/sentry/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/sentry/DESIGN.md",
     "sha256": "26a3fec689ac5d6729edf9ac0309e7ae19a8dbbf3f3cc1fa770dd1f386dbf655"
   },
   {
@@ -806,7 +806,7 @@
       "merchant",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/shopify/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/shopify/DESIGN.md",
     "sha256": "a3773d7dc788c46d58ea32dde1553d0f8bdab8e149c528fb87f26daa8752b28e"
   },
   {
@@ -821,7 +821,7 @@
       "collaboration",
       "enterprise"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/slack/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/slack/DESIGN.md",
     "sha256": "0776c418eca5ea738e063b12a4df022abd5dd47b06fc7fc692d29ff843a9087e"
   },
   {
@@ -836,7 +836,7 @@
       "photographic",
       "mission-driven"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/spacex/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/spacex/DESIGN.md",
     "sha256": "f7324b2b9dc77db3c584843419557913abedde990a88f9d51c5f579fc16d33ba"
   },
   {
@@ -851,7 +851,7 @@
       "streaming",
       "consumer"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/spotify/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/spotify/DESIGN.md",
     "sha256": "c38d21627fc56ef0c3a323c9453898c3db487a99a94fa75b8666bce22f830f00"
   },
   {
@@ -866,7 +866,7 @@
       "food-beverage",
       "loyalty"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/starbucks/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/starbucks/DESIGN.md",
     "sha256": "ccb31b3bba739a46509e6ed874f5085ba06c8788da613aecc21477e2b7bf3425"
   },
   {
@@ -881,7 +881,7 @@
       "financial-infra",
       "api"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/stripe/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/stripe/DESIGN.md",
     "sha256": "815c56d1067cf407936cecec18f161cfb1b891b5fcda09a45be398146cf9df40"
   },
   {
@@ -896,7 +896,7 @@
       "open-source",
       "white-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/supabase/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/supabase/DESIGN.md",
     "sha256": "2c39978cffb6958ecb1b1c716813ca9a16ff225da284bbca85b322dcd853d2b9"
   },
   {
@@ -911,7 +911,7 @@
       "saas",
       "editorial"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/superhuman/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/superhuman/DESIGN.md",
     "sha256": "1ff6985e77bfa4ff840d300e72a8c81df85f43a866e79946f9863bd1bc80fd03"
   },
   {
@@ -926,7 +926,7 @@
       "premium",
       "white-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/tesla/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/tesla/DESIGN.md",
     "sha256": "64fdb2f9f406c12ddc92fbe04a4e9ab2d04ef479d046b9572ff7b151252ab5d7"
   },
   {
@@ -941,7 +941,7 @@
       "news",
       "magazine"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/theverge/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/theverge/DESIGN.md",
     "sha256": "23cc899985ef0a2c76fde6f494cfbe2eb0fbd4ccfc8b9b7d76ada65cf723ef75"
   },
   {
@@ -956,7 +956,7 @@
       "infrastructure",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/together.ai/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/together.ai/DESIGN.md",
     "sha256": "e5ad97f1adfcba994ca8eed53c78cfac6e536e73f3b3f5ac6664cec1281dedbf"
   },
   {
@@ -971,7 +971,7 @@
       "super-app",
       "black-and-white"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/uber/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/uber/DESIGN.md",
     "sha256": "7dc6c616273a180d6dada324cd2527d30c6be239fbda18e8c77cbbaa1669addc"
   },
   {
@@ -986,7 +986,7 @@
       "devops",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/vercel/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/vercel/DESIGN.md",
     "sha256": "f36aebcadff6fc6f8fd6681ceaf2f7d561855a4e54628ae82c77d310df324de4"
   },
   {
@@ -1001,7 +1001,7 @@
       "editorial",
       "european"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/vodafone/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/vodafone/DESIGN.md",
     "sha256": "98fe28ffc0024c579f5799a0746a97313211a7c1c9677ca5bcb58dd1fc0c04bc"
   },
   {
@@ -1016,7 +1016,7 @@
       "agent",
       "platform"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/voltagent/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/voltagent/DESIGN.md",
     "sha256": "58171bc0cad20c49ec9a56a0c4c90431f5f389a6184fa091c5a889916fa36f1f"
   },
   {
@@ -1031,7 +1031,7 @@
       "productivity",
       "ide"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/warp/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/warp/DESIGN.md",
     "sha256": "b676aec6286089c3e602f0ac7330f44bb0c672849533f63e55f858146cb72a41"
   },
   {
@@ -1046,7 +1046,7 @@
       "colorful",
       "white-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/webflow/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/webflow/DESIGN.md",
     "sha256": "93114be9d8e8b6f257101aeea967c7fd56cc7aa6a1f7a87f45670480d996ffdb"
   },
   {
@@ -1061,7 +1061,7 @@
       "serif",
       "white-canvas"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/wired/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/wired/DESIGN.md",
     "sha256": "8bcde1a4e517a9d8f1bce2fd5568c1a4dbda9d29c46997d7c7a7719be797b7ef"
   },
   {
@@ -1076,7 +1076,7 @@
       "financial-app",
       "transfer"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/wise/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/wise/DESIGN.md",
     "sha256": "d71526bfaf3dad7356b508ac7e2d6501abea8293e2fabd0c4e7bfcf081b7d919"
   },
   {
@@ -1091,7 +1091,7 @@
       "frontier",
       "monochrome"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/x.ai/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/x.ai/DESIGN.md",
     "sha256": "72f97773e8cb53c3bff13d57eef573357302f0cd6a944409614aa71a19fdad48"
   },
   {
@@ -1106,7 +1106,7 @@
       "no-code",
       "integrations"
     ],
-    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-skill/sources/upstream/awesome-design-md/zapier/DESIGN.md",
+    "sourcePath": "/Users/wangcj/code/source/awesome-design-md-plugin/sources/upstream/awesome-design-md/zapier/DESIGN.md",
     "sha256": "f54f613acb9b6ca56e6caad67bd9b1e755bb22d79c7fd645a536904f0701e7b8"
   }
 ]
